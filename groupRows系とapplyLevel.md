@@ -82,4 +82,12 @@ index | Para Content
 </body>
 </html>
 
+待て待て。reduceLevelというものがある。これを使えば、Valuesを使う必要はない。結果は上と同じ。
+
+`|> reduceLevel fst (fun x y -> x + " " + y)`
+
 aggregateRowsByは、groupByとsliceColsとapplyLevelをまとめて実行するようなものなので、説明は省略する。
+
+なお、この例ではPara Contentというカラム一つだけを扱えばよかった。複数のカラムがあり、別の計算が必要になる場合はどうすればいいんだろう？もっとも簡単なのは、カラムごとにそれ専用のフレームをいったん作ってから計算し、最後にjoinする方法。第二引数のなかで、カラム名を知る方法があればもっと簡単なのだが、どうやらなさそう。
+
+
